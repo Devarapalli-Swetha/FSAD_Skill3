@@ -20,10 +20,8 @@ public class App
         try {
             session.beginTransaction();
 
-            /* ------------------------------------------------------
-               STEP 2: INSERT PRODUCTS (RUN THIS ONCE ONLY)
-               ------------------------------------------------------
-            Product p1 = new Product("Laptop", "Electronics", 55000, 5);
+            
+           /* Product p1 = new Product("Laptop", "Electronics", 55000, 5);
             Product p2 = new Product("Mouse", "Electronics", 500, 50);
             Product p3 = new Product("Chair", "Furniture", 3000, 15);
             Product p4 = new Product("Table", "Furniture", 7000, 7);
@@ -39,8 +37,8 @@ public class App
             session.save(p5);
             session.save(p6);
             session.save(p7);
-            session.save(p8);
-            */
+            session.save(p8);*/
+          
 
             /* ------------------------------------------------------
                STEP 3: SORTING (HQL)
